@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Smart ID Scanner</title>
+    <style>
+        body {
+
+            background-image: url('image.png');;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 100% 100%;
+          
+            font-family: Arial, sans-serif;
+            background-color: #33b3a2;
+            text-align: center;
+            padding: 20px;
+        }
+        .departments, button {
+            margin: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+        button {
+            background-color: #0f9b6d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+    <script>
+        function greetUser() {
+            const user = "User"; // Replace with a dynamic username from the server if available
+            document.getElementById("welcome-message").innerText = `Welcome, ${user}!`;
+        }
+    </script>
+</head>
+<body onload="greetUser()">
+    
+    <h1>Smart ID Scanner</h1>
+    <p id="welcome-message"></p>
+    <p>Welcome to the Smart ID Scanner system. Choose an option:</p>
+    <button onclick="window.location.href='/upload'">Upload ID</button>
+    <button onclick="window.location.href='/records'">View Records</button>
+    <h2>Departments</h2>
+    <div class="departments">
+        <button onclick="window.location.href='/records'">1. Finance</button>
+        <button onclick="window.location.href='/records'">2. Library</button>
+        <button onclick="window.location.href='/records'">3. IT</button>
+    </div>
+    <button onclick="window.location.href='/about'">About</button>
+</body>
+</html>
